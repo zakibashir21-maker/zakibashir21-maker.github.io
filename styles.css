@@ -13,3 +13,108 @@
 .project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .project-actions .button{font-size:.88rem;padding:11px 15px}
 @media(max-width:820px){.nav-github{width:max-content}.project-placeholder{height:240px}.project-actions{flex-direction:column}.project-actions .button{width:100%}}
+
+/* =========================================
+   FIRST LEGO League - Video Presentation
+   ========================================= */
+
+.project-grid {
+  align-items: start;
+}
+
+.project-video {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 18px;
+  background: #f7f8fb;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.video-label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.70rem;
+  font-weight: 900;
+  letter-spacing: 0.10em;
+}
+
+.project-video h4 {
+  margin: 8px 0;
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+
+.project-video p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive YouTube player */
+
+.video-wrapper {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #111827;
+  margin-top: 16px;
+}
+
+.video-wrapper iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border: 0;
+}
+
+.project-video .video-caption {
+  font-size: 0.80rem;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+/* YouTube button */
+
+.video-button {
+  background: #c91c1c;
+  color: #ffffff;
+  font-size: 0.85rem;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.video-button:hover {
+  background: #a91414;
+  transform: translateY(-2px);
+}
+
+/* FIRST LEGO League project card */
+
+.fll-card {
+  border: 1px solid rgba(95, 69, 216, 0.20);
+}
+
+.fll-card .details h4 {
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+/* Mobile optimization */
+
+@media (max-width: 600px) {
+
+  .project-video {
+    padding: 12px;
+  }
+
+  .project-video h4 {
+    font-size: 1.1rem;
+  }
+
+  .video-button {
+    width: 100%;
+    text-align: center;
+  }
+
+}
