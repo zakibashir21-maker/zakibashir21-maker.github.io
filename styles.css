@@ -118,3 +118,96 @@
   }
 
 }
+
+
+/* =========================================
+   Jazz Ensemble - Music Performance Video
+   ========================================= */
+
+.achievement-grid {
+  align-items: start;
+}
+
+.jazz-card {
+  border: 1px solid rgba(95, 69, 216, 0.20);
+  min-width: 0;
+}
+
+.jazz-video {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.jazz-video-label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.70rem;
+  font-weight: 900;
+  letter-spacing: 0.10em;
+}
+
+.jazz-video h4 {
+  margin: 8px 0 16px;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+/* Vertical YouTube Shorts player */
+
+.jazz-video-wrapper {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #111827;
+}
+
+.jazz-video-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Video caption */
+
+.jazz-video .jazz-video-caption {
+  font-size: 0.80rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* YouTube button */
+
+.jazz-video-button {
+  display: flex;
+  width: 100%;
+  background: #c91c1c;
+  color: #ffffff;
+  font-size: 0.85rem;
+  text-align: center;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.jazz-video-button:hover {
+  background: #a91414;
+  transform: translateY(-2px);
+}
+
+/* Mobile optimization */
+
+@media (max-width: 600px) {
+
+  .jazz-video-wrapper {
+    max-width: 280px;
+  }
+
+  .jazz-video h4 {
+    font-size: 1.1rem;
+  }
+
+}
