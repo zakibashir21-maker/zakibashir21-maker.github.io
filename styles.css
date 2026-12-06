@@ -211,3 +211,109 @@
   }
 
 }
+
+/* =========================================
+   Real School of Music - Rock Ensemble
+   ========================================= */
+
+.rock-card {
+  min-width: 0;
+  border: 1px solid rgba(95, 69, 216, 0.20);
+  transition: box-shadow 0.25s ease;
+}
+
+.rock-card:hover {
+  box-shadow: var(--shadow);
+}
+
+.rock-card h3 {
+  margin-bottom: 10px;
+}
+
+/* Performance category label */
+
+.rock-label {
+  display: inline-block;
+  background: #f0edff;
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+}
+
+/* Performance photograph */
+
+.rock-photo-wrapper {
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #201d3c;
+}
+
+.rock-photo-wrapper a {
+  display: block;
+}
+
+.rock-performance-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.rock-photo-wrapper:hover .rock-performance-image {
+  transform: scale(1.025);
+}
+
+/* View photograph button */
+
+.rock-photo-button {
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+  background: #f0edff;
+  color: var(--accent);
+  border: 1px solid rgba(95, 69, 216, 0.15);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.rock-photo-button:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Mobile optimization */
+
+@media (max-width: 600px) {
+
+  .rock-card {
+    padding: 20px;
+  }
+
+  .rock-label {
+    font-size: 0.65rem;
+  }
+
+  .rock-photo-wrapper {
+    border-radius: 12px;
+  }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .rock-performance-image {
+    transition: none;
+  }
+
+  .rock-photo-wrapper:hover .rock-performance-image {
+    transform: none;
+  }
+
+}
+
